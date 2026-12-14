@@ -1,14 +1,14 @@
-Computer Vision
+# Computer Vision
 
-Labs, Practice and Semester Project
+## Labs, Practice and Semester Project
 
 This repository contains my Computer Vision lab work, practical exercises, code implementations, and semester project.
 
-📚 Labs and Practice
+# 📚 Labs and Practice
 
 This section contains my Computer Vision lab tasks and practical implementations to develop an understanding of image processing and computer vision concepts.
 
-Contents
+# Contents
 
 Lab exercises and practical tasks
 
