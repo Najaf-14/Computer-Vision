@@ -1,3 +1,25 @@
+Computer Vision
+
+Labs, Practice and Semester Project
+
+This repository contains my Computer Vision lab work, practical exercises, code implementations, and semester project.
+
+📚 Labs and Practice
+
+This section contains my Computer Vision lab tasks and practical implementations to develop an understanding of image processing and computer vision concepts.
+
+Contents
+
+Lab exercises and practical tasks
+
+Python programming practice
+
+Image processing techniques
+
+Code implementations
+
+Experiments and assignments
+
 # Person and Vehicle Detection using YOLO11n
 
 ## 1. Project Overview
